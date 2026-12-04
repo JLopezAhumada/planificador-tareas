@@ -14,6 +14,10 @@ Aplicación web para registrar y organizar tareas. Permite crear una tarea con n
 - Tarea 5: método `render` que muestra las tareas en tarjetas y botón «Marcar como hecha» para cambiar el estado.
 - Tarea 6: botón «Eliminar» con `deleteTask` y tareas guardadas en localStorage con `save` y `load`.
 
+## Sprint 3
+
+- Tarea 8: persistencia en LocalStorage. `save()` guarda las tareas con `JSON.stringify` y el `currentId` como texto; `load()` las recupera con `JSON.parse` y `Number` al abrir la página, antes de `render()`. Las tareas y su estado se mantienen al recargar y los nuevos id siguen la numeración.
+
 ## Enlaces
 
 - GitHub Pages: https://jlopezahumada.github.io/planificador-tareas/

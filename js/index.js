@@ -11,6 +11,8 @@ if (localStorage.getItem('tasks') === null) {
   taskManager.save();
 }
 
+taskManager.render();
+
 console.log(taskManager.tasks);
 
 const newTaskForm = document.querySelector('#newTaskForm');
@@ -91,5 +93,3 @@ taskList.addEventListener('click', function (event) {
     taskManager.render();
   }
 });
-
-taskManager.render();
